@@ -1,0 +1,17 @@
+# Virtual environments
+rekognition-index-env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Folders
+cache/
+detections/
+index/
+
+# OS files
+Thumbs.db
+.DS_Store
